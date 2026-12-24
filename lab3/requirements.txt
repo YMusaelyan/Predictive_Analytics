@@ -1,0 +1,10 @@
+aeon==1.7.0
+ipykernel==7.4.0
+matplotlib==3.10.8
+numpy==2.3.5
+pandas==2.2.3
+pyarrow==25.0.1
+scikit-learn==1.8.0
+scipy==1.17.0
+seaborn==0.13.2
+statsmodels==0.15.0
